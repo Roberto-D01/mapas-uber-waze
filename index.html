@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Escolha seu app de navegação</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 40px; }
+    a {
+      display: block;
+      margin: 15px;
+      padding: 12px;
+      background: #007BFF;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+    a:hover { background: #0056b3; }
+    .uber { background: #000; }
+    .uber:hover { background: #333; }
+  </style>
+</head>
+<body>
+  <h2>📍 Como deseja abrir o local?</h2>
+  <p>Selecione o app para navegar:</p>
+
+  <!-- Google Maps -->
+  <a href="https://www.google.com/maps/dir//Largo+do+Farol+da+Barra,+401+-+Barra,+Salvador+-+BA,+40140-650/@-13.0099145,-38.5318723,19.27z/data=!4m9!4m8!1m0!1m5!1m1!1s0x716039c8776c059:0x92dc8dc16ab69ebf!2m2!1d-38.531809!2d-13.009998!3e0?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+    Abrir no Google Maps
+  </a>
+
+  <!-- Waze -->
+  <a href="https://ul.waze.com/ul?ll=-13.00998314%2C-38.53198171&navigate=yes&zoom=17&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location" target="_blank">
+    Abrir no Waze
+  </a>
+
+  <!-- Uber -->
+  <a class="uber" href="https://m.uber.com/go/home?ad_id=695741008212&amp;campaign_id=19855800155&amp;drop%5B0%5D=%7B%22addressLine1%22%3A%22Praia%20do%20Farol%20da%20Barra%22%2C%22addressLine2%22%3A%22Dist%C3%A2ncia%20do%20Centro%20de%20Salvador%20Km%205%20-%20Vit%C3%B3ria%20-%20Salvador%20-%20BA%2C%2040140-130%22%2C%22id%22%3A%22242565da-1e9b-ed06-0f8f-129c1123d5c2%22%2C%22source%22%3A%22SEARCH%22%2C%22latitude%22%3A-13.0100453%2C%22longitude%22%3A-38.5292684%2C%22provider%22%3A%22uber_places%22%7D&amp;kw=uber&amp;kwid=kwd-12633382&amp;marketing_vistor_id=88671ea7-0d51-4808-b588-fd596155aaf8&amp;uclick_id=7a7a1082-54cc-4c90-ad01-e915a90d6e66" target="_blank">
+    Chamar Uber
+  </a>
+</body>
+</html>
